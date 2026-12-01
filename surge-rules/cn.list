@@ -201,6 +201,7 @@ DOMAIN-SUFFIX,houyicaiji.com
 DOMAIN-SUFFIX,jinglingbiaozhu.com
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,pgyer.com
 DOMAIN-SUFFIX,tracup.com
@@ -3350,8 +3351,12 @@ DOMAIN-SUFFIX,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,chatterfly.tencent.com
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN-SUFFIX,workbuddy.cn
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com
@@ -4702,8 +4707,6 @@ DOMAIN-SUFFIX,114chn.com
 DOMAIN-SUFFIX,114piaowu.com
 DOMAIN-SUFFIX,114shouji.com
 DOMAIN-SUFFIX,119you.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,1637.com
 DOMAIN-SUFFIX,16888.com
