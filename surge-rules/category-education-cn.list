@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,aoshu.com
 DOMAIN-SUFFIX,eduu.com
 DOMAIN-SUFFIX,eduuu.com
 DOMAIN-SUFFIX,gaokao.com
+DOMAIN-SUFFIX,kmf.com
 DOMAIN-SUFFIX,speiyou.com
 DOMAIN-SUFFIX,tal.com
 DOMAIN-SUFFIX,xesimg.com
@@ -41,6 +42,8 @@ DOMAIN-SUFFIX,xueersi.com
 DOMAIN-SUFFIX,youjiao.com
 DOMAIN-SUFFIX,zhongkao.com
 DOMAIN-SUFFIX,zuowen.com
+DOMAIN-SUFFIX,muchong.com
+DOMAIN-SUFFIX,xmcimg.com
 DOMAIN-SUFFIX,banmaaike.com
 DOMAIN-SUFFIX,xiaoyuankousuan.com
 DOMAIN-SUFFIX,ybccode.com
@@ -117,6 +120,10 @@ DOMAIN-SUFFIX,bczcdn.com
 DOMAIN-SUFFIX,bczeducation.cn
 DOMAIN-SUFFIX,banxiaoer.com
 DOMAIN-SUFFIX,banxiaoer.net
+DOMAIN-SUFFIX,baoxuexi.cn
+DOMAIN-SUFFIX,baoxuexiedu.com
+DOMAIN-SUFFIX,lxzwedu.com
+DOMAIN-SUFFIX,stzy.com
 DOMAIN-SUFFIX,beie.org
 DOMAIN-SUFFIX,biyehome.net
 DOMAIN-SUFFIX,burningvocabulary.cn
@@ -131,6 +138,7 @@ DOMAIN-SUFFIX,dearedu.com
 DOMAIN-SUFFIX,dgjy.net
 DOMAIN-SUFFIX,dict.cn
 DOMAIN-SUFFIX,duifene.com
+DOMAIN-SUFFIX,dxsbb.com
 DOMAIN-SUFFIX,eduei.com
 DOMAIN-SUFFIX,eoffcn.com
 DOMAIN-SUFFIX,jinrongren.net
@@ -144,6 +152,7 @@ DOMAIN-SUFFIX,gaojidata.com
 DOMAIN-SUFFIX,gk100.com
 DOMAIN-SUFFIX,guojibk.com
 DOMAIN-SUFFIX,gzasc.com
+DOMAIN-SUFFIX,hanyuguoxue.com
 DOMAIN-SUFFIX,huatu.com
 DOMAIN-SUFFIX,sydw8.com
 DOMAIN-SUFFIX,huijiaoyun.com
@@ -173,10 +182,13 @@ DOMAIN-SUFFIX,neoschool.com
 DOMAIN-SUFFIX,oldboyedu.com
 DOMAIN-SUFFIX,pigai.org
 DOMAIN-SUFFIX,qingtingai.net
+DOMAIN-SUFFIX,53inside.com
+DOMAIN-SUFFIX,53zaixian.com
 DOMAIN-SUFFIX,quyixian.com
 DOMAIN-SUFFIX,rongdeji.cn
 DOMAIN-SUFFIX,rudder.com.cn
 DOMAIN-SUFFIX,saduck.top
+DOMAIN-SUFFIX,sparke.cn
 DOMAIN-SUFFIX,szu.app
 DOMAIN-SUFFIX,szu.moe
 DOMAIN-SUFFIX,tesoon.com
