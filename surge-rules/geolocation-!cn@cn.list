@@ -355,7 +355,7 @@ DOMAIN-SUFFIX,ntp.neu.edu.cn
 DOMAIN-SUFFIX,ntp.ntsc.ac.cn
 DOMAIN-SUFFIX,ntp.org.cn
 DOMAIN-SUFFIX,mapbox.cn
-URL-REGEX,^https?://(.+\.)*zh\.okaapps\.com(?::\d+)?(?:/|$)
+DOMAIN-SUFFIX,zh.okaapps.com
 DOMAIN-SUFFIX,reabble.cn
 DOMAIN-SUFFIX,swiftui.cn
 DOMAIN-SUFFIX,swiftui.com.cn

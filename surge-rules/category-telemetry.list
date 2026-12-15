@@ -63,3 +63,5 @@ DOMAIN-SUFFIX,include:xiaomi
 DOMAIN-SUFFIX,include:yandex
 DOMAIN-SUFFIX,include:youku
 DOMAIN-SUFFIX,include:zhihu
+DOMAIN-SUFFIX,51.la
+DOMAIN-SUFFIX,flurry.com

@@ -1,2 +1,2 @@
 DOMAIN-SUFFIX,okaapps.com
-URL-REGEX,^https?://(.+\.)*zh\.okaapps\.com(?::\d+)?(?:/|$)
+DOMAIN-SUFFIX,zh.okaapps.com
