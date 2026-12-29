@@ -58,4 +58,6 @@ DOMAIN-SUFFIX,labs.google.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN,stitch.googleapis.com
