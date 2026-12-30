@@ -30,7 +30,6 @@ DOMAIN,error-tracking.megamarket.tech
 DOMAIN,metrics.21-school.ru
 DOMAIN,sentry.sberauto.com
 DOMAIN,tracing-http.megamarket.tech
-DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,appmetrica.yandex.com
 DOMAIN-SUFFIX,appmetrica.yandex.net
 DOMAIN-SUFFIX,appmetrica.yandex.ru
@@ -51,3 +50,4 @@ DOMAIN,mc.yandex.net
 DOMAIN,mc.yango.com
 DOMAIN-SUFFIX,clickstream.sberbank.ru
 DOMAIN,sentry.iptv.rt.ru
+DOMAIN-SUFFIX,yadro.ru

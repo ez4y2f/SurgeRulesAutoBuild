@@ -1664,6 +1664,7 @@ DOMAIN-SUFFIX,unicreditbank.ru
 DOMAIN-SUFFIX,pochtabank.ru
 DOMAIN-SUFFIX,rncb.ru
 DOMAIN-SUFFIX,sbpvtb.ru
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
@@ -5323,6 +5324,7 @@ DOMAIN-SUFFIX,hbo.com.edgesuite.net
 DOMAIN-SUFFIX,hbo.map.fastly.net
 DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com
 DOMAIN-SUFFIX,hbomaxdash.s.llnwi.net
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,imdb
 DOMAIN-SUFFIX,boxofficemojo.com
 DOMAIN-SUFFIX,imdb.com
@@ -5673,6 +5675,8 @@ DOMAIN,adstudio-assets.scdn.co
 DOMAIN,bloodhound.spotify.com
 DOMAIN-SUFFIX,subscene.com
 DOMAIN,i.jeded.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tidalhifi.com
 DOMAIN-SUFFIX,wimpmusic.com
@@ -5715,6 +5719,10 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,tmdb.org
@@ -15411,13 +15419,14 @@ DOMAIN-SUFFIX,ubuntu.net
 DOMAIN-SUFFIX,ubuntuforums.org
 DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,canonical.com
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,registry.gitlab.com
 DOMAIN-SUFFIX,registry.k8s.io
 URL-REGEX,^https?://.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$)
@@ -15930,6 +15939,8 @@ DOMAIN-SUFFIX,wordpress.tv
 DOMAIN-SUFFIX,wp-themes.com
 DOMAIN-SUFFIX,wp.com
 DOMAIN-SUFFIX,wpvip.com
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,adventofcode.com
 DOMAIN-SUFFIX,almalinux.org
 DOMAIN-SUFFIX,alpinelinux.org
@@ -16497,6 +16508,7 @@ DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,google.ai
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
@@ -22792,6 +22804,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -22834,7 +22847,7 @@ DOMAIN-SUFFIX,cosmosdb.net
 DOMAIN-SUFFIX,devopsms.com
 DOMAIN-SUFFIX,gotcosmos.com
 DOMAIN-SUFFIX,hdinsightservices.cn
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,management-azure-devices-int.net
 DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX,management-azure-devices.cn
@@ -22889,8 +22902,6 @@ DOMAIN-SUFFIX,azchcdnr.com
 DOMAIN-SUFFIX,azchcdns.com
 DOMAIN,azure.microsoft.com
 DOMAIN,azuremarketplace.microsoft.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,azure-dns.cn
 DOMAIN-SUFFIX,azure-dns.com
 DOMAIN-SUFFIX,azure-dns.info
@@ -22906,6 +22917,7 @@ DOMAIN-SUFFIX,azure-dns-7.cn
 DOMAIN-SUFFIX,azure-dns-8.cn
 DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-dns-10.cn
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,bing
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.com.cn
@@ -23423,6 +23435,7 @@ DOMAIN-SUFFIX,vsallin.net
 DOMAIN-SUFFIX,wbd.ms
 DOMAIN-SUFFIX,what-fan.net
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
@@ -24231,6 +24244,8 @@ DOMAIN-SUFFIX,spacemail.com
 DOMAIN-SUFFIX,spaceship.com
 DOMAIN-SUFFIX,st.com
 DOMAIN-SUFFIX,stmicroelectronics.com.cn
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,gofile.me
 DOMAIN-SUFFIX,quickconnect.to
 DOMAIN-SUFFIX,synology.com

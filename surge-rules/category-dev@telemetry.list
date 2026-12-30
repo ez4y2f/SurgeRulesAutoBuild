@@ -12,3 +12,5 @@ DOMAIN,rt.services.visualstudio.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,perf.cloud.unity3d.com
 DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
